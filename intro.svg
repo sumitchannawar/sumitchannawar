@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="50" viewBox="0 0 560 50">
+  <title>Hi, I'm Sumit</title>
+  <style>
+    text { fill: #2196da; font: 20px "Fira Code", monospace; text-anchor: middle }
+    @media (prefers-reduced-motion: no-preference) {
+      text { animation: type 15s steps(var(--chars)) var(--delay) infinite both }
+      @keyframes type {
+        0% { opacity: 1; clip-path: inset(0 100% 0 0) fill-box }
+        24%, 32% { opacity: 1; clip-path: inset(0) fill-box }
+        33.333%, 100% { opacity: 0; clip-path: inset(0) fill-box }
+      }
+    }
+  </style>
+  <text x="280" y="32" opacity="1" style="--delay: -15s; --chars: 14">Hi👋, I'm Sumit</text>
+  <text x="280" y="32" opacity="0" style="--delay: -10s; --chars: 41">🧑‍💻Software Engineer at Aeries Technology</text>
+  <text x="280" y="32" opacity="0" style="--delay: -5s; --chars: 26">❣️Loves to learn new stuff</text>
+</svg>

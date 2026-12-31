@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Hi👋, I'm Sumit;🧑‍💻Software Engineer at Aeries Technology;❣️Loves to learn new stuff;&font=Fira%20Code&center=true&width=380&height=50&duration=4000&pause=1000">
+  <img src="./intro.svg" alt="Hi, I'm Sumit 👋 Software Engineer at Aeries Technology. I love learning new things." width="560">
 </p>
 
 ###
