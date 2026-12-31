@@ -29,6 +29,17 @@
 </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> 
 </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></p>
 
+## Open source
+
+Here are my recent merged contributions to other projects.
+
+<!-- contributions:start -->
+- [**GlobaLeaks · #4852**](https://github.com/globaleaks/globaleaks-whistleblowing-software/pull/4852) — Updated the file uploader to show time remaining in seconds, minutes, or hours, depending on the length of the upload.
+- [**pythonprogram · #303**](https://github.com/seeditsolution/pythonprogram/pull/303) — Added a calculator in Python.
+- [**pythonprogram · #251**](https://github.com/seeditsolution/pythonprogram/pull/251) — Added a Python program that converts Celsius to Fahrenheit.
+<!-- contributions:end -->
+
+[Browse my open-source pull requests](https://github.com/search?q=is%3Apr+author%3Asumit120398+-user%3Asumit120398&type=pullrequests)
 
 ###
 
