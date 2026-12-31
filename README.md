@@ -34,6 +34,7 @@
 Here are my recent merged contributions to other projects.
 
 <!-- contributions:start -->
+- [**sling · #27**](https://github.com/lywlywlywlywlyw/sling/pull/27) — Return a one\-line error for invalid grep_file patterns
 - [**GlobaLeaks · #4852**](https://github.com/globaleaks/globaleaks-whistleblowing-software/pull/4852) — Updated the file uploader to show time remaining in seconds, minutes, or hours, depending on the length of the upload.
 - [**pythonprogram · #303**](https://github.com/seeditsolution/pythonprogram/pull/303) — Added a calculator in Python.
 - [**pythonprogram · #251**](https://github.com/seeditsolution/pythonprogram/pull/251) — Added a Python program that converts Celsius to Fahrenheit.
