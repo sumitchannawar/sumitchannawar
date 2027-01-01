@@ -40,7 +40,7 @@ Here are my recent merged contributions to other projects.
 - [**pythonprogram · #251**](https://github.com/seeditsolution/pythonprogram/pull/251) — Added a Python program that converts Celsius to Fahrenheit.
 <!-- contributions:end -->
 
-[Browse my open-source pull requests](https://github.com/search?q=is%3Apr+author%3Asumit120398+-user%3Asumit120398&type=pullrequests)
+[Browse my open-source pull requests](https://github.com/search?q=is%3Apr+author%3Asumitchannawar+-user%3Asumitchannawar&type=pullrequests)
 
 ###
 

@@ -1,5 +1,6 @@
 import html
 import json
+import os
 import re
 from pathlib import Path
 from urllib.request import urlopen
@@ -12,7 +13,8 @@ summaries = {
     "seeditsolution/pythonprogram/251": ("pythonprogram", "Added a Python program that converts Celsius to Fahrenheit."),
 }
 
-query = "is:pr+is:merged+is:public+author:sumit120398+-user:sumit120398"
+owner_login = os.getenv("GITHUB_REPOSITORY_OWNER", "sumitchannawar")
+query = f"is:pr+is:merged+is:public+author:{owner_login}+-user:{owner_login}"
 with urlopen(f"https://api.github.com/search/issues?q={query}&sort=updated&per_page=100", timeout=30) as response:
     results = json.load(response)
 if results["incomplete_results"] or not results["items"]:
